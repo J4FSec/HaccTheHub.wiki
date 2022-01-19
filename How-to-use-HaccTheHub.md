@@ -1,5 +1,3 @@
-# How to use HaccTheHub
-
 After starting the system and open up the WebGUI as described in the README.md file, look at the lesson that you're interested in. In this example we'll be using `Learn nmap Basics`. Under the lesson name, besides the description, objective and prerequisites of the lesson, you can see a list of boxes required for the lesson.
 
 ![](https://raw.githubusercontent.com/J4FSec/HaccTheHub/main/images/requried_boxes.png)
