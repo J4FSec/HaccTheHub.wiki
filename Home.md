@@ -8,3 +8,5 @@ height="300">
 Open source self-hosted cyber security learning platform
 
 ![](https://github.com/J4FSec/HaccTheHub/blob/main/images/home.png)
+
+To learn more, check out the other pages on the sidebar.
